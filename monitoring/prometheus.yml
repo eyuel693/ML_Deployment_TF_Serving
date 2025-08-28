@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'tf_serving'
+    static_configs:
+      - targets: ['localhost:8501']   # REST API
+      - targets: ['localhost:8500']   # gRPC (optional)
+      - targets: ['localhost:8501/monitoring/prometheus/metrics'] # TensorFlow Serving metrics

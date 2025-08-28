@@ -1,0 +1,5 @@
+tensorflow==2.16.1
+kaggle==1.6.17
+numpy==1.26.4
+requests==2.32.3
+flask==3.0.3
